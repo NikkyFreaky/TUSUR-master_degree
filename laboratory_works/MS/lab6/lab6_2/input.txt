@@ -1,0 +1,15 @@
+50
+350
+exp1.txt
+60
+350
+exp2.txt
+50
+380
+exp3.txt
+60
+380
+exp4.txt
+55
+365
+exp5.txt
